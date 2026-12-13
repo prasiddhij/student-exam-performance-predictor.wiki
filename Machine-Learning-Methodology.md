@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--</span></h1><h2><span>Algorithm</span></h2><p><span>The project uses a Random Forest Regressor implemented through Scikit-learn.</span></p><p><span>Random Forest is an ensemble learning method that combines predictions from multiple decision trees.</span></p><h2><span>Input Features</span></h2>
+<!--StartFragment--><h1><span>Machine Learning Methodology</span></h1><h2><span>Algorithm</span></h2><p><span>The project uses a Random Forest Regressor implemented through Scikit-learn.</span></p><p><span>Random Forest is an ensemble learning method that combines predictions from multiple decision trees.</span></p><h2><span>Input Features</span></h2>
 Feature | Description
 -- | --
 Study Hours | Weekly study duration
